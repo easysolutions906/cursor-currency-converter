@@ -1,0 +1,6 @@
+{
+  "name": "currency-converter",
+  "description": "Real-time currency conversion and historical exchange rates for 30+ currencies. Convert, compare, and look up rates directly from your IDE.",
+  "version": "1.0.0",
+  "author": { "name": "easysolutions906" }
+}

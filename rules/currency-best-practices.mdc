@@ -1,0 +1,12 @@
+---
+description: Currency handling best practices
+globs: ["*.js", "*.ts", "*.py"]
+---
+
+When handling currency in applications:
+- Never use floating point for money calculations -- use integers (cents) or a decimal library
+- Always store the currency code alongside the amount (e.g., { amount: 1099, currency: 'USD' })
+- Display currency using Intl.NumberFormat with the appropriate locale and currency code
+- Cache exchange rates for at least 1 hour -- rates don't change more frequently than that
+- Store the rate date alongside converted amounts for audit purposes
+- Use ISO 4217 currency codes (3 uppercase letters: USD, EUR, GBP)
